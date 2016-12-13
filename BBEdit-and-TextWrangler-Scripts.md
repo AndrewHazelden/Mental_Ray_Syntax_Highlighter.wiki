@@ -1,5 +1,3 @@
-# BBEdit and TextWrangler Scripts #
-
 A suite of mental ray IDE (Integrated Development Environment) tools are provided with the mental ray syntax highlighters. These scripts work with BBEdit and TextWrangler. This collection of rendering TD centric scripts will boost your productivity when working with mental ray standalone, or mental ray for Maya.
 
 ![mental ray Scripts Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/mentalray-textwrangler-menus.gif)
