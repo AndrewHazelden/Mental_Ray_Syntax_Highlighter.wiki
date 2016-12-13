@@ -10,9 +10,9 @@ There is a new set of mental ray IDE (Integrated Development Environment) script
 
 ## Installation Topics ##
 
-- BBEdit and TextWrangler Install
+- [BBEdit and TextWrangler Install](https://github.com/AndrewHazelden/Mental_Ray_Syntax_Highlighter/wiki/BBEdit-and-TextWrangler-Install)
 
-- Notepad++ Install
+- [Notepad++ Install](https://github.com/AndrewHazelden/Mental_Ray_Syntax_Highlighter/wiki/Notepad-Plus-Plus-Install)
 
 ## BBEdit / TextWrangler Scripts Summary ##
 
