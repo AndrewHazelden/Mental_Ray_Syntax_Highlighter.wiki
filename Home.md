@@ -6,7 +6,7 @@ The  Notepad++, BBEdit, and TextWrangler syntax highlighting modules work with c
 
 There is a new set of mental ray IDE (Integrated Development Environment) scripts available for TextWrangler and BBEdit that boost your productivity when working with and setting up mental ray standalone.
 
-![Mental Ray Scripts Menu](screenshots/mentalray-textwrangler-menus.gif)
+![Mental Ray Scripts Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/mentalray-textwrangler-menus.gif)
 
 ## Installation Topics ##
 
