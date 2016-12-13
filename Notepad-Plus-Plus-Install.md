@@ -1,8 +1,10 @@
+# Notepad++ Install #
+
 ![Sample .mi file](screenshots/mental_ray_syntax_highlighter.png)
 
 ## Requirements ##
 
-The free program [Notepad++](https://notepad-plus-plus.org/download/) is required to use the syntax highlighter.
+This version of the syntax highlighting module works with [Notepad++](https://notepad-plus-plus.org/download/) on Windows.
 
 ## Download ##
 
@@ -51,6 +53,7 @@ If you open a Mental Ray .mi include file at this point you will see formatted t
 Open the **Language** menu and select **Mental Ray**. This will turn on syntax highlighting and make it easier to develop complex include files.
 
 ![Select the Mental Ray Language](screenshots/9_select_the_language.png)
+
 
 Here is an example Mental Ray .mi file with Notepad++ based syntax highlighting enabled:
 
