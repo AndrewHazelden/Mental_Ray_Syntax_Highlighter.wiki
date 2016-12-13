@@ -80,7 +80,7 @@ Open a file dialog and then convert a selected ASCII format .mi file into a comp
 
 #### <a name="convert-ascii-to-binary"></a>MR Convert .mi ASCII to Binary ####
 
-Take the currently open ASCII format .mi file and convert it into a compressed binary format .mi file
+Take the currently open ASCII format .mi file and convert it into a compressed binary format .mi file.
 
 ![MR](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/convert-ascii-to-binary.png)
 
