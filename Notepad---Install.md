@@ -1,5 +1,3 @@
-# Notepad++ Install #
-
 ![Sample .mi file](screenshots/mental_ray_syntax_highlighter.png)
 
 ## Requirements ##
