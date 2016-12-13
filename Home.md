@@ -10,7 +10,7 @@ A Flexera FlexNet Publisher lmadmin and IrayLM/NVPAC .lic license syntax highlig
 
 ## mental ray IDE Tools ##
 
-In addition to the syntax highlighter modules, a suite of mental ray IDE (Integrated Development Environment) tools are provided. These scripts work with BBEdit and TextWrangler. These rendering TD centric scripts will boost your productivity when working with mental ray standalone, or mental ray for Maya.
+In addition to the syntax highlighter modules, a suite of mental ray IDE (Integrated Development Environment) tools are provided. These scripts work with BBEdit and TextWrangler. The rendering TD centric scripts will boost your productivity when working with mental ray standalone, or mental ray for Maya.
 
 ![mental ray Scripts Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/mentalray-textwrangler-menus.gif)
 
