@@ -1,5 +1,3 @@
-# BBEdit and TextWrangler Install #
-
 ![Sample .mi file](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/tw_mental_ray_syntax_highlighter.png)
 
 ## Requirements ##
