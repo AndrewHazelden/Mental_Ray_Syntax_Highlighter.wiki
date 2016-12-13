@@ -2,17 +2,17 @@
 
 Click the **[Pages Tab](_pages)** to start browsing the wiki contents.
 
-This collection [Mental Ray](http://www.nvidia.com/object/nvidia-mental-ray-products.html) syntax highlighting modules work with Notepad++, BBEdit, and TextWrangler. The modules make it easier for a VFX artist or technical director to edit a Mental Ray .mi include file and scene files.
+This collection [mental ray](http://www.nvidia.com/object/nvidia-mental-ray-products.html) syntax highlighting modules work with Notepad++, BBEdit, and TextWrangler. The modules make it easier for a VFX artist or technical director to edit a mental ray .mi include file and scene files.
 
-A Flexera FlexNet Publisher lmadmin and IrayLM .lic license syntax highligher module is also included. This makes it easier to view a generated license file and edit properties like the host name or other parameters when you are setting up a new floating license server.
+A Flexera FlexNet Publisher lmadmin and IrayLM/NVPAC .lic license syntax highlighter module is also included. This makes it easier to view a generated license file and edit properties like the host name or other parameters when you are setting up a new floating license server.
 
-*The Mental Ray Syntax Highlighters are distributed under a GPL v3 license.*
+*The mental ray syntax highlighters are distributed under a GPL v3 license.*
 
 ## mental ray IDE Tools ##
 
 There is a new set of mental ray IDE (Integrated Development Environment) scripts available for TextWrangler and BBEdit that boost your productivity when working with and setting up mental ray standalone.
 
-![Mental Ray Scripts Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/mentalray-textwrangler-menus.gif)
+![mental ray Scripts Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/mentalray-textwrangler-menus.gif)
 
 ## Installation Topics ##
 
