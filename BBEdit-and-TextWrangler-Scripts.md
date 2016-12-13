@@ -70,6 +70,10 @@ There is a new set of mental ray IDE (Integrated Development Environment) script
 
 ### <a name="convert"></a>Convert ###
 
+The convert menu is used to translate the format of your .mi mental ray scenes. A binary format .mi document is more compact on your hard disk, while an ASCII format scene file is stored in plain text which means it is easier to edit the file but it does result in a .mi document that has a larger file size.
+
+![Convert Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/textwrangler-convert-menu.png)
+
 #### <a name="convert-ascii-to-binary-with-file-dialog"></a>MR Convert .mi ASCII to Binary With File Dialog ####
 
 Open a file dialog and then convert a selected .mi file into a compressed binary format .mi file.
@@ -87,6 +91,10 @@ Open a file dialog and then convert a selected .mi file into an ASCII format .mi
 Take the currently open .mi file and convert it into an ASCII format .mi file
 
 ### <a name="open-documentation"></a>Open Documentation ###
+
+The documentation menu has links to all of the mental ray for Maya and mental ray standalone reference materials on your system. This is the place to go when you are looking for a note on a specific mental ray setting, details on how to set up mental ray licensing, or if you need to find out what an obscure command line render flag is for the ray program.
+
+![Open Documentation Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/textwrangler-open-documentation-menu.png)
 
 #### <a name="open-documentation-mr-html"></a>MR Open Documentation MR HTML ####
 
@@ -146,6 +154,10 @@ The output from this script is a text document with mental ray details like:
 		United Kingdom (UK) No. 099 2024; Patents Pending.
 
 ### <a name="open-files-and-folders"></a>Open Files and Folders ###
+
+The Open Files and Folders section makes it easy to open up the configuration files that are used to set up mental ray for Maya and mental ray standalone. You can also use this section to access the log files that are generated when new batch renderings are created, or during the process of configuring FlexNet Publisher or NVPAC IrayLM based licensing.
+
+![Open Files and Folders Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/textwrangler-open-files-and-folders-menu.png)
 
 #### <a name="open-dot-bash-profile"></a>MR Open `.bash_profile` ####
 
@@ -351,6 +363,10 @@ You can edit the Applescript .scpt file to choose which version of the rayrc fil
 
 ### <a name="open-tools"></a>Open Tools ###
 
+The Open Tools section lets you access the common utilities that are needed when you are troubleshooting a rendering issue.
+
+![Open Tools Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/textwrangler-open-tools-menu.png)
+
 #### <a name="open-tool-activity-monitor"></a>MR Open Tool Activity Monitor ####
 
 Open up the macOS Activity Monitor program to inspect the running program and the CPU load:
@@ -437,6 +453,10 @@ Open up the macOS Terminal program:
 
 ### <a name="open-webpages"></a>Open Webpages ###
 
+The Open Webpages section provides a centralized place for mental ray specific webpage bookmarks. If you are using a floating license of mental ray, the "MR Open Web FlexNet Publisher lmadmin UI" menu item is handy for opening up the webpage address that is used for license management.
+
+![Open Webpages Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/textwrangler-open-webpages-menu.png)
+
 #### <a name="open-web-mentalray-twitter"></a>MR Open Web @mentalray Twitter ####
 
 Open up the @mentalray Twitter Webpage:
@@ -448,6 +468,8 @@ Open up the @mentalray Twitter Webpage:
 Open up the FlexNet Publisher lmadmin webpage management UI:
 
 [http://localhost:8090](http://localhost:8090)
+
+**Note:** If you are setting up lmadmin for the first time the default username is "admin" and the password is "admin". After you login to the lmadmin webpage you are guided through the process of customizing these login settings.
 
 #### <a name="open-web-nvidia-arc-forum"></a>MR Open Web NVIDIA ARC Forum ####
 
@@ -480,6 +502,14 @@ Open up the NVIDIA Support Webpage:
 [https://nvidia.custhelp.com/app/answers/list](https://nvidia.custhelp.com/app/answers/list)
 
 ### <a name="render"></a>Render ###
+
+The Render section provides a way to send your mental ray .mi scene files to mental ray standalone for a quick preview rendering.
+
+The menu items that have the "With File Dialog" at the end of their name will open up a file browser window that allows you to select the .mi scene file you want to render.
+
+The rendering menu items that don't have that addition on the end of their names will send the active document you are editing in TextWrangler/BBEdit to mental ray standalone for rendering.
+
+![Render Menu](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/textwrangler-render-menu.png)
 
 #### <a name="mr-standalone-render-distributed-with-file-dialog"></a>MR Standalone Render Distributed With File Dialog ####
 
