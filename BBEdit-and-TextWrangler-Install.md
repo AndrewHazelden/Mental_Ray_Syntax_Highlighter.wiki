@@ -9,13 +9,11 @@ This version of the syntax highlighting module requires either [TextWrangler (fr
 The Mental Ray Syntax Highlighter module is a free download.
 
 You can download a copy from my blog here:  
-
 [http://www.andrewhazelden.com/blog/2013/09/mental-ray-syntax-highlighter/](http://www.andrewhazelden.com/blog/2013/09/mental-ray-syntax-highlighter/)
 
 or
 
-You can download a copy from GitHub here:
-
+You can download a copy from GitHub here:  
 [Mental Ray Syntax Highlighter GitHub Project](https://github.com/AndrewHazelden/Mental_Ray_Syntax_Highlighter/releases)
 
 
@@ -96,7 +94,7 @@ This is the view with the  [Midnight Blue Color Scheme](http://www.andrewhazelde
 
 ## Install the Apple Scripts ##
 
-**Step 1.**  Copy the "mental ray" scripts folder from either the **BBEdit_and_Textwrangler/BBEdit Scripts** or **BBEdit_and_Textwrangler/TextWrangler Scripts** folder to your Scripts folder.
+**Step 4.**  Copy the "mental ray" scripts folder from either the **BBEdit_and_Textwrangler/BBEdit Scripts** or **BBEdit_and_Textwrangler/TextWrangler Scripts** folder to your Scripts folder.
 
 If you are using TextWrangler the scripts belongs in this folder:  
 
@@ -109,11 +107,3 @@ If you are using BBEdit the scripts belongs in this folder:
 * * *
 
 I hope this tool improves your coding workflow as you develop new .mi files using TextWrangler or BBEdit on a Mac OS X System.
-
-Cheers,  
-Andrew Hazelden
-
-eMail: [andrew@andrewhazelden.com](mailto:andrew@andrewhazelden.com)   
-Blog: [http://www.andrewhazelden.com](http://www.andrewhazelden.com)  
-Twitter: [@andrewhazelden](https://twitter.com/andrewhazelden)  
-Google+: [https://plus.google.com/u/0/105694670378845894137](https://plus.google.com/u/0/105694670378845894137)
