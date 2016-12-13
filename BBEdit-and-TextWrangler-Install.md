@@ -106,6 +106,8 @@ If you are using BBEdit the scripts belongs in this folder:
 
     ~/Library/Application Support/BBEdit/scripts/
 
+![TextWrangler Scripts Folder](http://www.andrewhazelden.com/projects/mental-ray-syntax-highlighter/images/textwrangler_mental_ray_applescripts.png)
+
 * * *
 
 I hope this tool improves your coding workflow as you develop new .mi files using TextWrangler or BBEdit on a Mac OS X System.
